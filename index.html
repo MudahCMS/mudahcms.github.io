@@ -33,6 +33,7 @@
       </a>
 
       <nav class="nav" id="mainNav" aria-label="Primary">
+        <a href="#showcase" data-i18n="nav.showcase">Demo</a>
         <a href="#architecture" data-i18n="nav.arch">Architecture</a>
         <a href="#features" data-i18n="nav.features">Modules</a>
         <a href="#roles" data-i18n="nav.roles">White-Label</a>
@@ -134,6 +135,43 @@
         <div class="metric">
           <span class="metric-num">EN / BM</span>
           <span class="metric-label" data-i18n="m.lang">100% Bilingual Parity</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 00 Demo Video & Screenshot Showcase -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="index-num">00</span>
+            <h2 class="section-title" data-i18n="demo.title">See Mudah CMS in action.</h2>
+          </div>
+          <p class="section-sub" data-i18n="demo.sub">A 15-second walkthrough and real desktop captures of the Public Site, Super Admin, Visual Page Builder, AI Studio, and White-Label Client Panel.</p>
+        </div>
+
+        <div class="demo-frame">
+          <div class="demo-bar">
+            <span class="kicker-gold" data-i18n="demo.video_label">VIDEO WALKTHROUGH &mdash; 15 SEC</span>
+            <span class="demo-url">mudah-cms / v1.1.2</span>
+          </div>
+          <video class="demo-video" controls autoplay muted loop playsinline poster="assets/screenshots/public-homepage.png">
+            <source src="assets/mudahcms-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="shot-tabs">
+          <div class="shot-bar" role="tablist" aria-label="Interface Screenshots">
+            <button type="button" class="shot-btn active" data-shot="assets/screenshots/public-homepage.png" data-caption-en="Public Homepage — Rendered by the Zero-PHP Universal Starter Theme" data-caption-ms="Halaman Utama Awam — Dijana oleh Tema Universal Starter Zero-PHP" data-i18n="shot.home">Public Site</button>
+            <button type="button" class="shot-btn" data-shot="assets/screenshots/super-admin-dashboard.png" data-caption-en="Super Admin Dashboard — Full module, theme, security &amp; backup control" data-caption-ms="Dashboard Super Admin — Kawalan penuh modul, tema, keselamatan &amp; sandaran" data-i18n="shot.admin">Super Admin</button>
+            <button type="button" class="shot-btn" data-shot="assets/screenshots/visual-page-builder.png" data-caption-en="Visual Page Builder — 23 modular sections with live preview &amp; structure lock" data-caption-ms="Visual Page Builder — 23 seksyen modular dengan pratonton langsung &amp; kunci struktur" data-i18n="shot.builder">Page Builder</button>
+            <button type="button" class="shot-btn" data-shot="assets/screenshots/ai-studio.png" data-caption-en="AI Studio — Generate sandboxed Zero-PHP Themes &amp; Zero-PHP/JS Add-ons" data-caption-ms="AI Studio — Jana Tema Zero-PHP &amp; Add-on Zero-PHP/JS bersandbox" data-i18n="shot.ai">AI Studio</button>
+            <button type="button" class="shot-btn" data-shot="assets/screenshots/client-panel.png" data-caption-en="White-Label Client Panel — Clean daily workspace with custom agency branding" data-caption-ms="Panel Klien White-Label — Ruang kerja harian bersih dengan jenama agensi anda" data-i18n="shot.client">Client Panel</button>
+          </div>
+          <div class="shot-stage">
+            <img id="shotPreview" src="assets/screenshots/public-homepage.png" alt="Mudah CMS Interface Screenshot" loading="lazy">
+            <p class="shot-caption" id="shotCaption">Public Homepage — Rendered by the Zero-PHP Universal Starter Theme</p>
+          </div>
         </div>
       </div>
     </section>

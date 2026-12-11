@@ -2,6 +2,7 @@
 (function () {
   var dict = {
     en: {
+      "nav.showcase": "Demo",
       "nav.arch": "Architecture",
       "nav.features": "Modules",
       "nav.roles": "White-Label",
@@ -72,9 +73,18 @@
       "dl.upg_btn": "Download Upgrade ZIP (8.45 MB)",
       "docs.cpanel": "cPanel Install Guide →",
       "docs.features": "Full Feature Reference →",
-      "docs.releases": "Release Notes →"
+      "docs.releases": "Release Notes →",
+      "demo.title": "See Mudah CMS in action.",
+      "demo.sub": "A 15-second walkthrough and real desktop captures of the Public Site, Super Admin, Visual Page Builder, AI Studio, and White-Label Client Panel.",
+      "demo.video_label": "VIDEO WALKTHROUGH — 15 SEC",
+      "shot.home": "Public Site",
+      "shot.admin": "Super Admin",
+      "shot.builder": "Page Builder",
+      "shot.ai": "AI Studio",
+      "shot.client": "Client Panel"
     },
     ms: {
+      "nav.showcase": "Demo",
       "nav.arch": "Seni Bina",
       "nav.features": "Modul",
       "nav.roles": "White-Label",
@@ -145,7 +155,15 @@
       "dl.upg_btn": "Muat Turun ZIP Upgrade (8.45 MB)",
       "docs.cpanel": "Panduan Pasang cPanel →",
       "docs.features": "Rujukan Ciri Penuh →",
-      "docs.releases": "Nota Keluaran →"
+      "docs.releases": "Nota Keluaran →",
+      "demo.title": "Lihat Mudah CMS beraksi.",
+      "demo.sub": "Tontonan ringkas 15 saat dan paparan skrin sebenar Laman Awam, Super Admin, Visual Page Builder, AI Studio, dan Panel Klien White-Label.",
+      "demo.video_label": "VIDEO DEMO RINGKAS — 15 SAAT",
+      "shot.home": "Laman Awam",
+      "shot.admin": "Super Admin",
+      "shot.builder": "Page Builder",
+      "shot.ai": "AI Studio",
+      "shot.client": "Panel Klien"
     }
   };
 
@@ -201,6 +219,23 @@
         panels[p].classList.toggle("active", panels[p].id === "tab-" + target);
       }
     });
+  }
+
+  // Screenshot Gallery Tabs
+  var shotBtns = document.querySelectorAll(".shot-btn");
+  var shotImg = document.getElementById("shotPreview");
+  var shotCap = document.getElementById("shotCaption");
+  if (shotBtns.length && shotImg && shotCap) {
+    for (var s = 0; s < shotBtns.length; s++) {
+      shotBtns[s].addEventListener("click", function () {
+        for (var y = 0; y < shotBtns.length; y++) {
+          shotBtns[y].classList.toggle("active", shotBtns[y] === this);
+        }
+        shotImg.src = this.getAttribute("data-shot");
+        var lang = document.documentElement.lang === "ms" ? "ms" : "en";
+        shotCap.textContent = this.getAttribute("data-caption-" + lang) || "";
+      });
+    }
   }
 
   // Mobile Menu
