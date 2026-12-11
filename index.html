@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mudah CMS — Lightweight Laravel 13 + SQLite CMS</title>
+  <meta name="description" content="Crash-proof Laravel 13 + SQLite CMS for shared cPanel hosting. Visual Page Builder, AI Studio, White-Label Client Panel, zero npm.">
+  <meta property="og:title" content="Mudah CMS — Lightweight Laravel 13 + SQLite CMS">
+  <meta property="og:description" content="Build visually, hand over safely with White-Label Client Panel, and deploy effortlessly on shared cPanel hosting.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mudahcms.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("mudahcms_theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">MUDAH CMS</span>
+        <span class="ver-tag">1.1.2</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary">
+        <a href="#architecture" data-i18n="nav.arch">Architecture</a>
+        <a href="#features" data-i18n="nav.features">Modules</a>
+        <a href="#roles" data-i18n="nav.roles">White-Label</a>
+        <a href="#deploy" data-i18n="nav.deploy">Deploy</a>
+        <a href="https://github.com/dhiyafaris/MudahCMS" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="seg-control" role="group" aria-label="Language">
+          <button type="button" class="seg-btn active" data-lang="en">EN</button>
+          <button type="button" class="seg-btn" data-lang="ms">BM</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <a href="#deploy" class="btn btn-gold btn-sm" data-i18n="nav.download">Download</a>
+
+        <button type="button" class="icon-btn menu-btn" id="menuToggle" aria-label="Menu" aria-expanded="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: Dark Swiss Editorial -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <p class="hero-kicker" data-i18n="hero.meta">LARAVEL 13 &mdash; SQLITE &mdash; ZERO NPM &mdash; APACHE-2.0</p>
+          <h1 class="hero-title" data-i18n="hero.title">The crash-proof CMS built for real client handovers.</h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-lead-col">
+            <p class="hero-lead" data-i18n="hero.lead">
+              Ship client websites on shared cPanel hosting without MySQL, Node.js, or fragile plugins. Visual Page Builder, White-Label Client Panel, and sandboxed AI Studio in a single 8.45 MB ZIP.
+            </p>
+            <div class="hero-actions">
+              <a href="https://github.com/dhiyafaris/MudahCMS/releases/download/v1.1.2/mudah-cms-1.1.2.zip" class="btn btn-gold">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span data-i18n="hero.dl">Download v1.1.2 ZIP</span>
+              </a>
+              <a href="https://github.com/dhiyafaris/MudahCMS" target="_blank" rel="noopener" class="btn btn-outline">
+                <span data-i18n="hero.source">Browse Source</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="spec-panel" aria-label="Technical Overview">
+            <div class="spec-row">
+              <span class="spec-key">Runtime</span>
+              <span class="spec-val">PHP 8.3+ / Laravel 13</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Database</span>
+              <span class="spec-val">Single-File SQLite</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Theme Sandbox</span>
+              <span class="spec-val gold">Zero-PHP Enforced</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Add-on Sandbox</span>
+              <span class="spec-val gold">Zero-PHP &amp; Zero-JS</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">AI Connector</span>
+              <span class="spec-val">BYOK + REST / MCP 2.0</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">cPanel Package</span>
+              <span class="spec-val">8.45 MB (--no-dev)</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Swiss Metrics Band -->
+    <section class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric">
+          <span class="metric-num">23</span>
+          <span class="metric-label" data-i18n="m.sections">Modular Builder Sections</span>
+        </div>
+        <div class="metric">
+          <span class="metric-num">06</span>
+          <span class="metric-label" data-i18n="m.blueprints">One-Click Starter Blueprints</span>
+        </div>
+        <div class="metric">
+          <span class="metric-num">00</span>
+          <span class="metric-label" data-i18n="m.npm">npm Build Steps Required</span>
+        </div>
+        <div class="metric">
+          <span class="metric-num">EN / BM</span>
+          <span class="metric-label" data-i18n="m.lang">100% Bilingual Parity</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Architecture -->
+    <section class="section" id="architecture">
+      <div class="container swiss-split">
+        <div class="swiss-left">
+          <span class="index-num">01</span>
+          <h2 class="section-title" data-i18n="arch.title">Engineered so nothing breaks in production.</h2>
+          <p class="section-sub" data-i18n="arch.sub">Every theme, add-on, and AI-generated bundle passes strict static analysis before touching disk.</p>
+        </div>
+
+        <div class="swiss-right hairline-grid cols-1">
+          <div class="cell">
+            <h3 data-i18n="a1.t">Zero-PHP Theme Engine</h3>
+            <p data-i18n="a1.d">Themes contain only <code>theme.json</code>, <code>templates/*.html</code>, and static assets. Protected <code>themes/starter</code> fallback guarantees zero white-screens.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="a2.t">Zero-PHP &amp; Zero-JS Add-ons</h3>
+            <p data-i18n="a2.d">Add-ons are restricted to <code>addon.json</code>, <code>template.html</code>, and <code>style.css</code>. Validated by <code>ExtensionSecurityScanner</code> &amp; <code>SafeTemplateEngine</code>.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="a3.t">Hardened Auth &amp; 2FA</h3>
+            <p data-i18n="a3.d">Pure-PHP RFC 6238 TOTP with local SVG QR, Email/Telegram OTP, 8 recovery codes, 5-attempt brute-force lockout, custom admin URL, and encrypted secrets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Modules -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="index-num">02</span>
+            <h2 class="section-title" data-i18n="feat.title">Complete stack, zero plugin tax.</h2>
+          </div>
+          <p class="section-sub" data-i18n="feat.sub">Enable only the modules each client needs from Super Admin settings.</p>
+        </div>
+
+        <div class="hairline-grid cols-3">
+          <div class="cell">
+            <h3 data-i18n="f1.t">Visual Section Page Builder</h3>
+            <p data-i18n="f1.d">23 modular sections, 6 blueprints, per-page header/footer toggles, Header Menu Controls, and Complete Footer Customizer.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="f2.t">AI Studio &amp; MCP Connector</h3>
+            <p data-i18n="f2.d">Generate themes &amp; add-ons via BYOK Gemini/OpenAI, copy-paste format, or external AI agents over REST &amp; MCP JSON-RPC 2.0.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="f3.t">E-Commerce &amp; Orders</h3>
+            <p data-i18n="f3.d">Modular payment drivers with built-in WhatsApp Checkout and DuitNow QR / Bank Transfer, product catalog, and order tracking.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="f4.t">Blog, WYSIWYG &amp; Custom Slug</h3>
+            <p data-i18n="f4.d">Pure-Vanilla WYSIWYG editor, customizable blog label and URL slug, media library, and clean SEO-ready markup.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="f5.t">Forms, Bio Links &amp; Gallery</h3>
+            <p data-i18n="f5.d">Contact Form Custom Fields Builder, Form Inbox, Link-in-Bio page, Visitor Stats, and Gallery with keyboard Prev/Next Lightbox.</p>
+          </div>
+          <div class="cell">
+            <h3 data-i18n="f6.t">Email &amp; Telegram Bot Alerts</h3>
+            <p data-i18n="f6.d">Crash-proof notifications via cPanel sendmail, Custom SMTP, or Telegram Bot for orders, form leads, OTPs, and security lockouts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 White-Label & Roles -->
+    <section class="section" id="roles">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="index-num">03</span>
+            <h2 class="section-title" data-i18n="roles.title">Designed for freelancers handing over to clients.</h2>
+          </div>
+          <p class="section-sub" data-i18n="roles.sub">Keep technical controls in Super Admin. Give clients a clean, white-labeled workspace with optional structure lock.</p>
+        </div>
+
+        <div class="role-tabs">
+          <div class="tab-bar" role="tablist">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="client" data-i18n="roles.tab_client">Client / Editor Panel</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="admin" data-i18n="roles.tab_admin">Super Admin / Developer</button>
+          </div>
+
+          <div class="tab-panel active" id="tab-client" role="tabpanel">
+            <div class="role-grid">
+              <div class="role-summary">
+                <span class="kicker-gold" data-i18n="roles.c_tag">WHITE-LABEL FRIENDLY</span>
+                <h3 data-i18n="roles.c_title">Your agency brand, zero technical clutter.</h3>
+                <p data-i18n="roles.c_desc">Super Admin can set a custom Client Panel brand name (defaults to Mudah CMS) and lock page structure so clients only edit text and images safely.</p>
+              </div>
+              <ul class="spec-list">
+                <li data-i18n="roles.c1">Visual Page Builder (content/image edits; structure lockable)</li>
+                <li data-i18n="roles.c2">Pages, Header Menu Controls, Posts &amp; WYSIWYG Editor</li>
+                <li data-i18n="roles.c3">Media Library, Bio Links, Gallery &amp; Display Settings</li>
+                <li data-i18n="roles.c4">Products, Orders, Form Inbox &amp; Custom Form Fields</li>
+                <li data-i18n="roles.c5">Design Tokens, Mood Presets, Fonts &amp; Footer Customizer</li>
+                <li data-i18n="roles.c6">Built-in 10-Chapter Bilingual CMS Guide &amp; own 2FA Profile</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-admin" role="tabpanel">
+            <div class="role-grid">
+              <div class="role-summary">
+                <span class="kicker-gold" data-i18n="roles.a_tag">FULL CONTROL</span>
+                <h3 data-i18n="roles.a_title">Architecture, AI Studio &amp; Security.</h3>
+                <p data-i18n="roles.a_desc">Complete control over modules, themes, add-on display placement, notifications, backups, and security audit logs.</p>
+              </div>
+              <ul class="spec-list">
+                <li data-i18n="roles.a1">White-Label Client Brand Name &amp; Client Structure Lock</li>
+                <li data-i18n="roles.a2">Active Website Modules &amp; Custom Blog Label / URL Slug</li>
+                <li data-i18n="roles.a3">Theme Studio, Draft Live Preview &amp; Add-on Placement</li>
+                <li data-i18n="roles.a4">AI Studio (Themes &amp; Add-ons) + External API Tokens (MCP/REST)</li>
+                <li data-i18n="roles.a5">Users, Custom Admin Login URL &amp; Security Audit Log</li>
+                <li data-i18n="roles.a6">SMTP / Telegram Bot, SQLite Backup &amp; DB Updates</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Deploy -->
+    <section class="section" id="deploy">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="index-num">04</span>
+            <h2 class="section-title" data-i18n="dl.title">Upload to cPanel. Open /install. Done.</h2>
+          </div>
+          <p class="section-sub" data-i18n="dl.sub">Pre-built production ZIPs with <code>--no-dev</code> dependencies and root <code>.htaccess</code> included.</p>
+        </div>
+
+        <div class="hairline-grid cols-2">
+          <div class="cell deploy-cell">
+            <span class="kicker-gold" data-i18n="dl.fresh_tag">FRESH INSTALL</span>
+            <h3 data-i18n="dl.fresh_t">mudah-cms-1.1.2.zip</h3>
+            <p data-i18n="dl.fresh_d">For new websites. Extract directly into <code>public_html</code>, set PHP 8.3+, and visit <code>yourdomain.com/install</code>.</p>
+            <a href="https://github.com/dhiyafaris/MudahCMS/releases/download/v1.1.2/mudah-cms-1.1.2.zip" class="btn btn-gold">
+              <span data-i18n="dl.fresh_btn">Download Fresh ZIP (8.45 MB)</span>
+            </a>
+          </div>
+
+          <div class="cell deploy-cell">
+            <span class="kicker-muted" data-i18n="dl.upg_tag">SAFE UPGRADE</span>
+            <h3 data-i18n="dl.upg_t">mudah-cms-1.1.2-upgrade.zip</h3>
+            <p data-i18n="dl.upg_d">For existing Mudah CMS sites. Safely preserves your <code>.env</code>, <code>database.sqlite</code>, media, themes, and add-ons.</p>
+            <a href="https://github.com/dhiyafaris/MudahCMS/releases/download/v1.1.2/mudah-cms-1.1.2-upgrade.zip" class="btn btn-outline">
+              <span data-i18n="dl.upg_btn">Download Upgrade ZIP (8.45 MB)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="docs-bar">
+          <a href="https://github.com/dhiyafaris/MudahCMS/blob/main/docs/CPANEL-INSTALL.md" target="_blank" rel="noopener" data-i18n="docs.cpanel">cPanel Install Guide &rarr;</a>
+          <a href="https://github.com/dhiyafaris/MudahCMS/blob/main/docs/FEATURES.md" target="_blank" rel="noopener" data-i18n="docs.features">Full Feature Reference &rarr;</a>
+          <a href="https://github.com/dhiyafaris/MudahCMS/releases" target="_blank" rel="noopener" data-i18n="docs.releases">Release Notes &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">MUDAH CMS &copy; DHIYAFARIS &mdash; APACHE-2.0</span>
+      <div class="footer-links">
+        <a href="https://github.com/dhiyafaris/MudahCMS" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/dhiyafaris/MudahCMS/releases/tag/v1.1.2" target="_blank" rel="noopener">v1.1.2</a>
+        <a href="https://github.com/dhiyafaris/MudahCMS/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
