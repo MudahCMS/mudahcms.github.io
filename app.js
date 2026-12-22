@@ -7,10 +7,11 @@
       "nav.features": "Modules",
       "nav.roles": "White-Label",
       "nav.deploy": "Deploy",
+      "nav.guide": "Guide",
       "nav.download": "Download",
       "hero.meta": "LARAVEL 13 · SQLITE · ZERO NPM · APACHE-2.0",
       "hero.title": "The crash-proof CMS built for real client handovers.",
-      "hero.lead": "Ship client websites on shared cPanel hosting without MySQL, Node.js, or fragile plugins. Visual Page Builder, White-Label Client Panel, and sandboxed AI Studio in a single 8.5 MB ZIP.",
+      "hero.lead": "Ship client websites on shared cPanel hosting without MySQL, Node.js, or fragile plugins. Visual Page Builder, White-Label Client Panel, and sandboxed AI Studio in a single 9.7 MB ZIP.",
       "hero.dl": "Download v1.1.7 ZIP",
       "hero.source": "Browse Source",
       "m.sections": "Modular Builder Sections",
@@ -66,11 +67,12 @@
       "dl.fresh_tag": "FRESH INSTALL",
       "dl.fresh_t": "mudah-cms-1.1.7.zip",
       "dl.fresh_d": "For new websites. Extract directly into public_html, set PHP 8.3+, and visit yourdomain.com/install.",
-      "dl.fresh_btn": "Download Fresh ZIP (8.5 MB)",
+      "dl.fresh_btn": "Download Fresh ZIP (9.7 MB)",
       "dl.upg_tag": "SAFE UPGRADE",
       "dl.upg_t": "mudah-cms-1.1.7-upgrade.zip",
       "dl.upg_d": "For existing Mudah CMS sites. Keeps your .env, database.sqlite, uploads, and your own themes and add-ons (the built-in ones are updated). From v1.1.4, later updates install with one click in System & Backup.",
-      "dl.upg_btn": "Download Upgrade ZIP (8.5 MB)",
+      "dl.upg_btn": "Download Upgrade ZIP (9.7 MB)",
+      "docs.wiki": "User Guide & Tutorials →",
       "docs.cpanel": "cPanel Install Guide →",
       "docs.features": "Full Feature Reference →",
       "docs.releases": "Release Notes →",
@@ -91,10 +93,11 @@
       "nav.features": "Modul",
       "nav.roles": "White-Label",
       "nav.deploy": "Pasang",
+      "nav.guide": "Panduan",
       "nav.download": "Muat Turun",
       "hero.meta": "LARAVEL 13 · SQLITE · SIFAR NPM · APACHE-2.0",
       "hero.title": "CMS kalis ralat yang dibina untuk serahan klien sebenar.",
-      "hero.lead": "Lancar laman web klien di shared hosting cPanel tanpa MySQL, Node.js, atau plugin rapuh. Visual Page Builder, Panel Klien White-Label, dan AI Studio bersandbox dalam satu ZIP 8.5 MB.",
+      "hero.lead": "Lancar laman web klien di shared hosting cPanel tanpa MySQL, Node.js, atau plugin rapuh. Visual Page Builder, Panel Klien White-Label, dan AI Studio bersandbox dalam satu ZIP 9.7 MB.",
       "hero.dl": "Muat Turun ZIP v1.1.7",
       "hero.source": "Lihat Kod Sumber",
       "m.sections": "Seksyen Builder Modular",
@@ -150,11 +153,12 @@
       "dl.fresh_tag": "PEMASANGAN BARU",
       "dl.fresh_t": "mudah-cms-1.1.7.zip",
       "dl.fresh_d": "Untuk laman web baru. Ekstrak terus ke public_html, tetapkan PHP 8.3+, dan layari domainanda.com/install.",
-      "dl.fresh_btn": "Muat Turun ZIP Fresh (8.5 MB)",
+      "dl.fresh_btn": "Muat Turun ZIP Fresh (9.7 MB)",
       "dl.upg_tag": "NAIK TARAF SELAMAT",
       "dl.upg_t": "mudah-cms-1.1.7-upgrade.zip",
       "dl.upg_d": "Untuk laman Mudah CMS sedia ada. Mengekalkan .env, database.sqlite, muat naik, serta tema dan add-on anda sendiri (yang terbina dikemas kini). Mulai v1.1.4, kemas kini seterusnya dipasang dengan satu klik dalam Sistem & Sandaran.",
-      "dl.upg_btn": "Muat Turun ZIP Upgrade (8.5 MB)",
+      "dl.upg_btn": "Muat Turun ZIP Upgrade (9.7 MB)",
+      "docs.wiki": "Panduan Pengguna & Tutorial →",
       "docs.cpanel": "Panduan Pasang cPanel →",
       "docs.features": "Rujukan Ciri Penuh →",
       "docs.releases": "Nota Keluaran →",
@@ -190,6 +194,10 @@
     for (var i = 0; i < els.length; i++) {
       var k = els[i].getAttribute("data-i18n");
       if (d[k]) els[i].textContent = d[k];
+    }
+    var links = document.querySelectorAll("[data-href-" + lang + "]");
+    for (var h = 0; h < links.length; h++) {
+      links[h].href = links[h].getAttribute("data-href-" + lang);
     }
     var btns = document.querySelectorAll("[data-lang]");
     for (var j = 0; j < btns.length; j++) {
