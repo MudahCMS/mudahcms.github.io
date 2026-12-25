@@ -216,6 +216,46 @@
     if (localStorage.getItem("mudahcms_lang") === "ms") setLang("ms");
   } catch (e) {}
 
+  // Newest version: ask GitHub for the latest release and update the version, sizes and download links.
+  // The numbers written in index.html and the lists above stay as they are if GitHub doesn't answer.
+  function showLatestRelease(release) {
+    var version = /^v(\d+\.\d+\.\d+)$/.exec(release.tag_name || "");
+    var zip = null, hasUpgrade = false;
+    (release.assets || []).forEach(function (file) {
+      if (version && file.name === "mudah-cms-" + version[1] + ".zip") zip = file;
+      if (version && file.name === "mudah-cms-" + version[1] + "-upgrade.zip") hasUpgrade = true;
+    });
+    if (!zip || !hasUpgrade || !(zip.size > 0)) return;
+
+    var writtenVersion = document.querySelector(".ver-tag").textContent.trim();
+    var writtenSize = /[\d.]+ MB/.exec(document.querySelector(".spec-size").textContent)[0];
+    var size = (zip.size / 1048576).toFixed(1) + " MB";
+    function current(text) {
+      return text.split(writtenVersion).join(version[1]).split(writtenSize).join(size);
+    }
+
+    ["en", "ms"].forEach(function (lang) {
+      Object.keys(dict[lang]).forEach(function (key) { dict[lang][key] = current(dict[lang][key]); });
+    });
+    // Only elements that hold plain text, so formatting inside longer ones is left alone.
+    document.querySelectorAll("[data-i18n], .ver-tag, .spec-size, .demo-url, .ver-link").forEach(function (el) {
+      if (!el.children.length && current(el.textContent) !== el.textContent) el.textContent = current(el.textContent);
+    });
+    document.querySelectorAll('a[href*="/MudahCMS/releases/"]').forEach(function (link) {
+      link.href = current(link.getAttribute("href"));
+    });
+  }
+
+  if (window.fetch && window.AbortController) {
+    var stop = new AbortController();
+    var timer = setTimeout(function () { stop.abort(); }, 5000);
+    fetch("https://api.github.com/repos/dhiyafaris/MudahCMS/releases/latest", { signal: stop.signal })
+      .then(function (response) { return response.ok ? response.json() : {}; })
+      .then(showLatestRelease)
+      .catch(function () { /* No answer: the written version stays. */ })
+      .then(function () { clearTimeout(timer); });
+  }
+
   // Role Tabs
   var tabBtns = document.querySelectorAll(".tab-btn");
   for (var t = 0; t < tabBtns.length; t++) {
