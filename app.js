@@ -3,10 +3,7 @@
   var dict = {
     en: {
       "nav.showcase": "Demo",
-      "nav.arch": "Architecture",
-      "nav.features": "Modules",
-      "nav.roles": "White-Label",
-      "nav.deploy": "Deploy",
+      "nav.features": "Features",
       "nav.guide": "Guide",
       "nav.download": "Download",
       "hero.meta": "LARAVEL 13 · SQLITE · ZERO NPM · APACHE-2.0",
@@ -89,10 +86,7 @@
     },
     ms: {
       "nav.showcase": "Demo",
-      "nav.arch": "Seni Bina",
-      "nav.features": "Modul",
-      "nav.roles": "White-Label",
-      "nav.deploy": "Pasang",
+      "nav.features": "Ciri-ciri",
       "nav.guide": "Panduan",
       "nav.download": "Muat Turun",
       "hero.meta": "LARAVEL 13 · SQLITE · SIFAR NPM · APACHE-2.0",
